@@ -1,0 +1,4 @@
+california quail,15
+red tailed hawk,3
+great blue heron, 1
+california scrub-jay,5
